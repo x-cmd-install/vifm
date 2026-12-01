@@ -1,111 +1,36 @@
-- repo: scoop
-  subrepo: extras
+- repo: alpine_3_18
+  subrepo: community
+  srcname: vifm
   binname: vifm
   visiblename: vifm
-  version: 0.14.5
-  origversion: null
-  status: newest
+  version: "0.13"
+  origversion: 0.13-r0
+  status: outdated
+  summary: ncurses vi-like file manager
+  maintainers:
+    - mps@arvanta.net
   licenses:
-    - GPL-2.0-only
-- repo: slackbuilds
-  srcname: system/vifm
-  visiblename: system/vifm
+    - GPL-2.0-or-later
+- repo: stalix_dev
+  srcname: bin/vifm
+  binname: bin/vifm
+  visiblename: bin/vifm
   version: 0.14.5
   origversion: null
   status: newest
   maintainers:
-    - xaizek@posteo.net
+    - anton@samokhvalov.xyz
   categories:
-    - system
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: vifm
-  binname: vifm
-  visiblename: vifm
-  version: 0.14.4
-  origversion: 0.14.4-1
-  status: outdated
-  summary: A file manager with curses interface, which provides Vi[m]-like environment
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_17
-  subrepo: community
-  srcname: vifm
-  binname: vifm-zsh-completion
-  visiblename: vifm-zsh-completion
-  version: 0.12.1
-  origversion: 0.12.1-r1
-  status: outdated
-  summary: Zsh completions for vifm
-  maintainers:
-    - mps@arvanta.net
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_17
-  subrepo: community
-  srcname: vifm
-  binname: vifm-doc
-  visiblename: vifm-doc
-  version: 0.12.1
-  origversion: 0.12.1-r1
-  status: outdated
-  summary: ncurses vi-like file manager (documentation)
-  maintainers:
-    - mps@arvanta.net
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_17
-  subrepo: community
-  srcname: vifm
-  binname: vifm-fish-completion
-  visiblename: vifm-fish-completion
-  version: 0.12.1
-  origversion: 0.12.1-r1
-  status: outdated
-  summary: Fish completions for vifm
-  maintainers:
-    - mps@arvanta.net
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_17
-  subrepo: community
-  srcname: vifm
-  binname: vifm-bash-completion
-  visiblename: vifm-bash-completion
-  version: 0.12.1
-  origversion: 0.12.1-r1
-  status: outdated
-  summary: Bash completions for vifm
-  maintainers:
-    - mps@arvanta.net
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_17
-  subrepo: community
-  srcname: vifm
-  binname: vifm
-  visiblename: vifm
-  version: 0.12.1
-  origversion: 0.12.1-r1
-  status: outdated
-  summary: ncurses vi-like file manager
-  maintainers:
-    - mps@arvanta.net
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_18
-  subrepo: community
-  srcname: vifm
-  binname: vifm
-  visiblename: vifm
+    - bin
+- repo: wikidata
+  srcname: Q28035406
+  visiblename: Vifm
   version: "0.13"
-  origversion: 0.13-r0
+  origversion: null
   status: outdated
-  summary: ncurses vi-like file manager
-  maintainers:
-    - mps@arvanta.net
+  summary: ncurses-based file manager with ideas from vi and mutt
   licenses:
-    - GPL-2.0-or-later
+    - GNU General Public License
 - repo: alpine_3_18
   subrepo: community
   srcname: vifm
@@ -184,6 +109,17 @@
     - mps@arvanta.net
   licenses:
     - GPL-2.0-or-later
+- repo: yacp
+  srcname: vifm
+  binnames:
+    - vifm
+  visiblename: vifm
+  version: 0.14.5
+  origversion: null
+  status: newest
+  summary: Ncurses based file manager with vi like keybindings
+  categories:
+    - Utils
 - repo: alpine_3_19
   subrepo: community
   srcname: vifm
@@ -864,22 +800,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-misc
-- repo: fedora_39
-  subrepo: release
-  srcname: vifm
-  binnames:
-    - vifm
-    - vifm-debuginfo
-    - vifm-debugsource
-  visiblename: vifm
-  version: "0.13"
-  origversion: 0.13-2.fc39
-  status: outdated
-  summary: Vifm is a file manager with curses interface
-  licenses:
-    - GPLv2+
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: updates
   srcname: vifm
@@ -1105,18 +1025,6 @@
     - krekhov.dev@gmail.com
   categories:
     - utils
-- repo: openbsd
-  srcname: sysutils/vifm
-  binname: vifm
-  visiblename: sysutils/vifm
-  version: 0.14.4
-  origversion: null
-  status: outdated
-  summary: ncurses file manager with Vim-like everything
-  maintainers:
-    - xaizek@posteo.net
-  categories:
-    - sysutils
 - repo: liguros_stable
   srcname: app-misc/vifm
   visiblename: app-misc/vifm
@@ -1169,6 +1077,18 @@
     - GPL-2
   categories:
     - app-misc
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: vifm
+  visiblename: vifm
+  version: "0.13"
+  origversion: 0.13-bp156.1.5
+  status: outdated
+  summary: Ncurses based file manager with vi like keybindings
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Productivity/File utilities
 - repo: macports
   srcname: sysutils/vifm
   binname: vifm
@@ -1183,6 +1103,17 @@
     - GPL-2+
   categories:
     - sysutils
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: vifm
+  binname: vifm
+  visiblename: vifm
+  version: 0.14.4
+  origversion: 0.14.4-1
+  status: outdated
+  summary: A file manager with curses interface, which provides Vi[m]-like environment
+  licenses:
+    - GPL-2.0-or-later
 - repo: manjaro_testing
   subrepo: extra
   srcname: vifm
@@ -1210,9 +1141,9 @@
   srcname: vifm
   binname: vifm
   visiblename: vifm
-  version: 0.14.4
-  origversion: 0.14.4-1
-  status: outdated
+  version: 0.14.5
+  origversion: 0.14.5-1
+  status: newest
   summary: Ncurses based file manager with vi like keybindings
   licenses:
     - spdx:GPL-2.0-or-later
@@ -1282,6 +1213,18 @@
     - 7c6f434c@mail.ru
   licenses:
     - GPL-2.0
+- repo: openbsd
+  srcname: sysutils/vifm
+  binname: vifm
+  visiblename: sysutils/vifm
+  version: 0.14.4
+  origversion: null
+  status: outdated
+  summary: ncurses file manager with Vim-like everything
+  maintainers:
+    - xaizek@posteo.net
+  categories:
+    - sysutils
 - repo: openmandriva_rolling
   subrepo: unsupported/release
   srcname: vifm
@@ -1320,18 +1263,6 @@
   visiblename: vifm
   version: 0.12.1
   origversion: 0.12.1-bp155.1.5
-  status: outdated
-  summary: Ncurses based file manager with vi like keybindings
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Productivity/File utilities
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: vifm
-  visiblename: vifm
-  version: "0.13"
-  origversion: 0.13-bp156.1.5
   status: outdated
   summary: Ncurses based file manager with vi like keybindings
   licenses:
@@ -1529,6 +1460,25 @@
     - GPL-2.0-or-later
   categories:
     - File tools
+- repo: scoop
+  subrepo: extras
+  binname: vifm
+  visiblename: vifm
+  version: 0.14.5
+  origversion: null
+  status: newest
+  licenses:
+    - GPL-2.0-only
+- repo: slackbuilds
+  srcname: system/vifm
+  visiblename: system/vifm
+  version: 0.14.5
+  origversion: null
+  status: newest
+  maintainers:
+    - xaizek@posteo.net
+  categories:
+    - system
 - repo: solus
   srcname: vifm
   binname: vifm
@@ -1558,17 +1508,6 @@
   categories:
     - debug
 - repo: stalix
-  srcname: bin/vifm
-  binname: bin/vifm
-  visiblename: bin/vifm
-  version: 0.14.5
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: stalix_dev
   srcname: bin/vifm
   binname: bin/vifm
   visiblename: bin/vifm
@@ -1758,23 +1697,3 @@
     - humbertogilgomes@protonmail.com
   licenses:
     - GPL-2.0-or-later
-- repo: wikidata
-  srcname: Q28035406
-  visiblename: Vifm
-  version: "0.13"
-  origversion: null
-  status: outdated
-  summary: ncurses-based file manager with ideas from vi and mutt
-  licenses:
-    - GNU General Public License
-- repo: yacp
-  srcname: vifm
-  binnames:
-    - vifm
-  visiblename: vifm
-  version: 0.14.5
-  origversion: null
-  status: newest
-  summary: Ncurses based file manager with vi like keybindings
-  categories:
-    - Utils
