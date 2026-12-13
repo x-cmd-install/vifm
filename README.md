@@ -14,13 +14,13 @@ x install vifm
 
 ## Code insight
 
-Total: **213,972** lines of code across **925** files in the top 5 languages.
+Total: **214,166** lines of code across **924** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 172,829 | 16,816 | 34,132 | 653 |
+| C | 173,015 | 16,842 | 34,174 | 653 |
 | Bitbake | 17,474 | 0 | 5 | 1 |
-| CHeader | 12,512 | 12,064 | 5,538 | 243 |
+| CHeader | 12,519 | 12,071 | 5,540 | 242 |
 | Autoconf | 4,262 | 223 | 268 | 3 |
 | Lua | 1,865 | 296 | 338 | 25 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.14.5` (2026-10-20)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-12
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 3,301 · **Forks**: 150 · **Open issues**: 1,032 · **Contributors**: 70
+- **Stars**: 3,302 · **Forks**: 150 · **Open issues**: 1,032 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 103 · **Open PRs**: 3 · **Closed issues**: 886 · **Open issues**: 146 · **Commits**: 13978
+- **Releases**: 36 · **Merged PRs**: 103 · **Open PRs**: 3 · **Closed issues**: 886 · **Open issues**: 146 · **Commits**: 13985
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 3 | 1 | 0 | 3 | 34 |
-| last60d | 2026-10-13 | 1 | 3 | 1 | 2 | 6 | 71 |
-| 90d | 2026-09-13 | 1 | 4 | 1 | 5 | 7 | 83 |
-| last180d | 2026-06-15 | 1 | 5 | 1 | 7 | 10 | 153 |
-| 360d | 2025-12-17 | 2 | 14 | 3 | 25 | 20 | 353 |
-| last720d | 2024-12-22 | 7 | 19 | 3 | 76 | 36 | 645 |
+| 30d | 2026-11-13 | 0 | 2 | 1 | 0 | 3 | 29 |
+| last60d | 2026-10-14 | 1 | 3 | 1 | 2 | 6 | 66 |
+| 90d | 2026-09-14 | 1 | 4 | 1 | 5 | 6 | 90 |
+| last180d | 2026-06-16 | 1 | 5 | 1 | 7 | 10 | 157 |
+| 360d | 2025-12-18 | 2 | 14 | 3 | 25 | 20 | 349 |
+| last720d | 2024-12-23 | 7 | 19 | 3 | 76 | 36 | 646 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for vifm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:57:05Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:21:07Z._
