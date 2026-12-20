@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,302 · **Forks**: 151 · **Open issues**: 1,033 · **Contributors**: 71
+- **Stars**: 3,301 · **Forks**: 151 · **Open issues**: 1,033 · **Contributors**: 71
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 2 | 2 | 0 | 4 | 37 |
-| last60d | 2026-10-20 | 1 | 4 | 2 | 1 | 6 | 74 |
-| 90d | 2026-09-20 | 1 | 5 | 2 | 4 | 7 | 98 |
-| last180d | 2026-06-22 | 1 | 6 | 2 | 7 | 11 | 165 |
-| 360d | 2025-12-24 | 2 | 14 | 4 | 25 | 21 | 357 |
-| last720d | 2024-12-29 | 7 | 20 | 4 | 75 | 37 | 649 |
+| 30d | 2026-11-20 | 0 | 2 | 2 | 0 | 4 | 31 |
+| last60d | 2026-10-21 | 0 | 4 | 2 | 1 | 6 | 65 |
+| 90d | 2026-09-21 | 1 | 5 | 2 | 4 | 7 | 98 |
+| last180d | 2026-06-23 | 1 | 6 | 2 | 7 | 11 | 165 |
+| 360d | 2025-12-25 | 2 | 14 | 4 | 25 | 21 | 355 |
+| last720d | 2024-12-30 | 7 | 20 | 4 | 75 | 37 | 649 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for vifm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:30:26Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:22:01Z._
