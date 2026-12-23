@@ -31,7 +31,7 @@ x install vifm
 评分最低的几项:
 
 - **Code-Review** (0/10) — Found 2/30 approved changesets -- score normalized to 0
-- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Token-Permissions** (-1/10) — No tokens found
 - **Packaging** (-1/10) — packaging workflow not detected
 
 ## 源代码
@@ -48,7 +48,7 @@ x install vifm
 
 ## 流行度
 
-- **Star**: 3,305 · **Fork**: 151 · **开放 issue**: 1,033 · **贡献者**: 72
+- **Star**: 3,304 · **Fork**: 151 · **开放 issue**: 1,033 · **贡献者**: 72
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install vifm
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 2 | 3 | 1 | 3 | 39 |
-| last60d | 2026-10-23 | 0 | 5 | 3 | 2 | 5 | 73 |
-| 90d | 2026-09-23 | 1 | 6 | 3 | 5 | 6 | 106 |
-| last180d | 2026-06-25 | 1 | 7 | 3 | 8 | 10 | 173 |
-| 360d | 2025-12-27 | 2 | 15 | 5 | 26 | 20 | 363 |
-| last720d | 2025-01-01 | 7 | 21 | 5 | 76 | 36 | 657 |
+| 30d | 2026-11-23 | 0 | 2 | 3 | 1 | 3 | 39 |
+| last60d | 2026-10-24 | 0 | 5 | 3 | 2 | 5 | 73 |
+| 90d | 2026-09-24 | 1 | 6 | 3 | 5 | 6 | 106 |
+| last180d | 2026-06-26 | 1 | 7 | 3 | 8 | 10 | 173 |
+| 360d | 2025-12-28 | 2 | 15 | 5 | 26 | 20 | 363 |
+| last720d | 2025-01-02 | 7 | 21 | 5 | 76 | 36 | 656 |
 
 ## Release 资产
 
@@ -89,4 +89,4 @@ vifm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T06:56:59Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:21:28Z._
