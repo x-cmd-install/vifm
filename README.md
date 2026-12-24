@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,304 · **Forks**: 151 · **Open issues**: 1,033 · **Contributors**: 72
+- **Stars**: 3,305 · **Forks**: 152 · **Open issues**: 1,033 · **Contributors**: 72
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 105 · **Open PRs**: 5 · **Closed issues**: 887 · **Open issues**: 146 · **Commits**: 14001
+- **Releases**: 36 · **Merged PRs**: 105 · **Open PRs**: 6 · **Closed issues**: 887 · **Open issues**: 146 · **Commits**: 14001
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 2 | 3 | 1 | 3 | 39 |
-| last60d | 2026-10-24 | 0 | 5 | 3 | 2 | 5 | 73 |
-| 90d | 2026-09-24 | 1 | 6 | 3 | 5 | 6 | 106 |
-| last180d | 2026-06-26 | 1 | 7 | 3 | 8 | 10 | 173 |
-| 360d | 2025-12-28 | 2 | 15 | 5 | 26 | 20 | 363 |
-| last720d | 2025-01-02 | 7 | 21 | 5 | 76 | 36 | 656 |
+| 30d | 2026-11-24 | 0 | 2 | 4 | 1 | 3 | 39 |
+| last60d | 2026-10-25 | 0 | 5 | 4 | 2 | 5 | 73 |
+| 90d | 2026-09-25 | 1 | 6 | 4 | 5 | 6 | 106 |
+| last180d | 2026-06-27 | 1 | 7 | 4 | 8 | 10 | 173 |
+| 360d | 2025-12-29 | 2 | 15 | 6 | 26 | 20 | 363 |
+| last720d | 2025-01-03 | 7 | 21 | 6 | 76 | 36 | 656 |
 
 ## Release assets
 
@@ -80,6 +80,25 @@ Lowest-scoring checks:
 | [vifm-w64-se-0.14.5-binary.zip](https://github.com/vifm/vifm/releases/download/v0.14.5/vifm-w64-se-0.14.5-binary.zip) | 1.5 MiB | `other` |
 | [vifm-w64-se-0.14.5-binary.zip.asc](https://github.com/vifm/vifm/releases/download/v0.14.5/vifm-w64-se-0.14.5-binary.zip.asc) | 870 B | `other` |
 
+## Distribution status
+
+Reported by **142** distros on [repology.org](https://repology.org/project/vifm). **40** are ✅ on the latest upstream release, **93** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.14.5` | ✅ latest |
+| Debian 14 | `0.14.5` | ✅ latest |
+| Debian 13 | `0.14` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.14.3` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.12` | ⚠️ outdated |
+| Arch | `0.14.4` | ⚠️ outdated |
+| Homebrew | `0.14.5` | ✅ latest |
+| Fedora rawhide | `0.14.3` | ⚠️ outdated |
+| Nix unstable | `0.14.5` | ✅ latest |
+| Void | `0.14.5` | ✅ latest |
+| Alpine edge | `0.14.5` | ✅ latest |
+| openSUSE Tumbleweed | `0.14.5` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for vifm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `vifm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -89,4 +108,4 @@ Install metadata for vifm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:21:27Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:26:44Z._
