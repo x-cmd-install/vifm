@@ -1,34 +1,43 @@
-- repo: gnuguix
+- repo: pureos_landing
+  subrepo: landing/main
   srcname: vifm
-  binname: vifm
+  binnames:
+    - vifm
   visiblename: vifm
-  version: 0.14.5
-  origversion: null
-  status: newest
-  summary: Flexible vi-like file manager using ncurses
-- repo: haikuports_master
-  srcname: app-misc/vifm
-  visiblename: app-misc/vifm
-  version: "0.12"
-  origversion: null
+  version: "0.14"
+  origversion: 0.14-3
   status: outdated
+  maintainers:
+    - krekhov.dev@gmail.com
   categories:
-    - app-misc
-- repo: homebrew
+    - utils
+- repo: raspbian_oldstable
+  subrepo: main
   srcname: vifm
+  binnames:
+    - vifm
   visiblename: vifm
-  version: 0.14.5
-  origversion: null
-  status: newest
-  summary: Ncurses-based file manager with vi-like keybindings
-- repo: homebrew
+  version: "0.12"
+  origversion: 0.12-1
+  status: outdated
+  maintainers:
+    - onovy@debian.org
+  categories:
+    - utils
+- repo: raspbian_stable
+  subrepo: main
   srcname: vifm
+  binnames:
+    - vifm
   visiblename: vifm
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Ncurses-based file manager with vi-like keybindings
-- repo: kali_rolling
+  version: "0.14"
+  origversion: 0.14-3
+  status: outdated
+  maintainers:
+    - krekhov.dev@gmail.com
+  categories:
+    - utils
+- repo: raspbian_testing
   subrepo: main
   srcname: vifm
   binnames:
@@ -41,6 +50,13 @@
     - krekhov.dev@gmail.com
   categories:
     - utils
+- repo: chocolatey
+  binname: vifm
+  visiblename: vifm
+  version: 0.14.5
+  origversion: null
+  status: newest
+  summary: Vifm is a curses based vi[m] like file manager extended with some useful ideas from mutt.
 - repo: ubuntu_20_04
   subrepo: focal/universe
   srcname: vifm
@@ -54,6 +70,15 @@
     - onovy@debian.org
   categories:
     - universe/utils
+- repo: chromebrew
+  srcname: vifm
+  visiblename: vifm
+  version: 0.14.5
+  origversion: null
+  status: newest
+  summary: Vifm is an ncurses based file manager with vi like keybindings/modes/options/commands/configuration, which also borrows some useful ideas from mutt.
+  licenses:
+    - GPL-2
 - repo: alpine_3_18
   subrepo: community
   srcname: vifm
@@ -706,22 +731,6 @@
   summary: A file manager with curses interface, which provides Vi[m]-like environment
   licenses:
     - GPL-2.0-or-later
-- repo: chocolatey
-  binname: vifm
-  visiblename: vifm
-  version: 0.14.5
-  origversion: null
-  status: newest
-  summary: Vifm is a curses based vi[m] like file manager extended with some useful ideas from mutt.
-- repo: chromebrew
-  srcname: vifm
-  visiblename: vifm
-  version: 0.14.5
-  origversion: null
-  status: newest
-  summary: Vifm is an ncurses based file manager with vi like keybindings/modes/options/commands/configuration, which also borrows some useful ideas from mutt.
-  licenses:
-    - GPL-2
 - repo: debian_11
   subrepo: bullseye/main
   srcname: vifm
@@ -922,6 +931,12 @@
     - GPLv2+
   categories:
     - Unspecified
+- repo: pld
+  srcname: vifm
+  visiblename: vifm
+  version: 0.14.5
+  origversion: 0.14.5-1
+  status: newest
 - repo: fedora_41
   subrepo: release
   srcname: vifm
@@ -1072,6 +1087,49 @@
     - GPL-2
   categories:
     - app-misc
+- repo: gnuguix
+  srcname: vifm
+  binname: vifm
+  visiblename: vifm
+  version: 0.14.5
+  origversion: null
+  status: newest
+  summary: Flexible vi-like file manager using ncurses
+- repo: haikuports_master
+  srcname: app-misc/vifm
+  visiblename: app-misc/vifm
+  version: "0.12"
+  origversion: null
+  status: outdated
+  categories:
+    - app-misc
+- repo: homebrew
+  srcname: vifm
+  visiblename: vifm
+  version: 0.14.5
+  origversion: null
+  status: newest
+  summary: Ncurses-based file manager with vi-like keybindings
+- repo: homebrew
+  srcname: vifm
+  visiblename: vifm
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Ncurses-based file manager with vi-like keybindings
+- repo: kali_rolling
+  subrepo: main
+  srcname: vifm
+  binnames:
+    - vifm
+  visiblename: vifm
+  version: 0.14.5
+  origversion: 0.14.5-1
+  status: newest
+  maintainers:
+    - krekhov.dev@gmail.com
+  categories:
+    - utils
 - repo: liguros_stable
   srcname: app-misc/vifm
   visiblename: app-misc/vifm
@@ -1226,6 +1284,19 @@
     - 7c6f434c@mail.ru
   licenses:
     - GPL-2.0
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: vifm
+  binnames:
+    - vifm
+  visiblename: vifm
+  version: 0.10.1
+  origversion: 0.10.1-4
+  status: outdated
+  maintainers:
+    - onovy@debian.org
+  categories:
+    - utils
 - repo: nix_stable_26_05
   srcname: vifm
   visiblename: vifm
@@ -1357,7 +1428,7 @@
   categories:
     - utils
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: vifm
   binnames:
     - vifm
@@ -1370,7 +1441,7 @@
   categories:
     - utils
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: vifm
   binnames:
     - vifm
@@ -1418,77 +1489,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - sysutils
-- repo: pld
-  srcname: vifm
-  visiblename: vifm
-  version: 0.14.5
-  origversion: 0.14.5-1
-  status: newest
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: vifm
-  binnames:
-    - vifm
-  visiblename: vifm
-  version: 0.10.1
-  origversion: 0.10.1-4
-  status: outdated
-  maintainers:
-    - onovy@debian.org
-  categories:
-    - utils
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: vifm
-  binnames:
-    - vifm
-  visiblename: vifm
-  version: "0.14"
-  origversion: 0.14-3
-  status: outdated
-  maintainers:
-    - krekhov.dev@gmail.com
-  categories:
-    - utils
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: vifm
-  binnames:
-    - vifm
-  visiblename: vifm
-  version: "0.12"
-  origversion: 0.12-1
-  status: outdated
-  maintainers:
-    - onovy@debian.org
-  categories:
-    - utils
-- repo: raspbian_stable
-  subrepo: main
-  srcname: vifm
-  binnames:
-    - vifm
-  visiblename: vifm
-  version: "0.14"
-  origversion: 0.14-3
-  status: outdated
-  maintainers:
-    - krekhov.dev@gmail.com
-  categories:
-    - utils
-- repo: raspbian_testing
-  subrepo: main
-  srcname: vifm
-  binnames:
-    - vifm
-  visiblename: vifm
-  version: 0.14.5
-  origversion: 0.14.5-1
-  status: newest
-  maintainers:
-    - krekhov.dev@gmail.com
-  categories:
-    - utils
 - repo: rosa_13
   subrepo: contrib/release
   srcname: vifm
