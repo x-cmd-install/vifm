@@ -14,11 +14,11 @@ x install vifm
 
 ## Code insight
 
-Total: **214,201** lines of code across **924** files in the top 5 languages.
+Total: **214,214** lines of code across **924** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 173,049 | 16,850 | 34,177 | 653 |
+| C | 173,062 | 16,853 | 34,181 | 653 |
 | Bitbake | 17,474 | 0 | 5 | 1 |
 | CHeader | 12,519 | 12,070 | 5,539 | 242 |
 | Autoconf | 4,262 | 223 | 268 | 3 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.14.5` (2026-10-20)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-28
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 3,305 · **Forks**: 152 · **Open issues**: 1,033 · **Contributors**: 72
+- **Stars**: 3,307 · **Forks**: 154 · **Open issues**: 1,033 · **Contributors**: 75
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 105 · **Open PRs**: 6 · **Closed issues**: 887 · **Open issues**: 146 · **Commits**: 14001
+- **Releases**: 36 · **Merged PRs**: 108 · **Open PRs**: 14 · **Closed issues**: 887 · **Open issues**: 146 · **Commits**: 14011
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 2 | 4 | 1 | 3 | 23 |
-| last60d | 2026-10-28 | 0 | 5 | 4 | 2 | 5 | 64 |
-| 90d | 2026-09-28 | 1 | 6 | 4 | 5 | 6 | 96 |
-| last180d | 2026-06-30 | 1 | 7 | 4 | 8 | 10 | 173 |
-| 360d | 2026-01-01 | 2 | 15 | 6 | 24 | 19 | 363 |
-| last720d | 2025-01-06 | 7 | 21 | 6 | 75 | 36 | 653 |
+| 30d | 2026-11-29 | 0 | 5 | 12 | 1 | 3 | 33 |
+| last60d | 2026-10-30 | 0 | 8 | 12 | 1 | 5 | 74 |
+| 90d | 2026-09-30 | 1 | 9 | 12 | 5 | 6 | 106 |
+| last180d | 2026-07-02 | 1 | 10 | 12 | 7 | 10 | 183 |
+| 360d | 2026-01-03 | 2 | 18 | 14 | 24 | 19 | 373 |
+| last720d | 2025-01-08 | 7 | 23 | 14 | 75 | 36 | 659 |
 
 ## Release assets
 
@@ -80,6 +80,25 @@ Lowest-scoring checks:
 | [vifm-w64-se-0.14.5-binary.zip](https://github.com/vifm/vifm/releases/download/v0.14.5/vifm-w64-se-0.14.5-binary.zip) | 1.5 MiB | `other` |
 | [vifm-w64-se-0.14.5-binary.zip.asc](https://github.com/vifm/vifm/releases/download/v0.14.5/vifm-w64-se-0.14.5-binary.zip.asc) | 870 B | `other` |
 
+## Distribution status
+
+Reported by **142** distros on [repology.org](https://repology.org/project/vifm). **41** are ✅ on the latest upstream release, **92** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.14.5` | ✅ latest |
+| Debian 14 | `0.14.5` | ✅ latest |
+| Debian 13 | `0.14` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.14.3` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.12` | ⚠️ outdated |
+| Arch | `0.14.4` | ⚠️ outdated |
+| Homebrew | `0.14.5` | ✅ latest |
+| Fedora rawhide | `0.14.3` | ⚠️ outdated |
+| Nix unstable | `0.14.5` | ✅ latest |
+| Void | `0.14.5` | ✅ latest |
+| Alpine edge | `0.14.5` | ✅ latest |
+| openSUSE Tumbleweed | `0.14.5` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for vifm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `vifm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -89,4 +108,4 @@ Install metadata for vifm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:05:10Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:28:07Z._
